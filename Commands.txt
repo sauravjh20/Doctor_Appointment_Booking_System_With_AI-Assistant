@@ -1,0 +1,52 @@
+Commands for Doctor Appointment Booking System with AI Assistant
+
+Step 1: Setup Requirements
+•	Visual Studio Code or any preferred IDE
+•	Google Chrome Browser
+•	Node.js (v18 or higher) – https://nodejs.org
+
+Step 2: Download the Project
+Clone or download the project from GitHub:
+Repository: MSCS-Fall2025-Kumar
+Commands:
+cd MSCS-Fall2025-Kumar
+
+Step 3: Install Dependencies
+Run the following commands to install all required dependencies
+•	npm install express — Install Express.js for backend server functionality
+•	npm install mongoose — Install Mongoose for MongoDB connection
+•	npm install react react-dom — Install React and React DOM for frontend UI
+•	npm install cors — Install CORS for secure API communication
+•	npm install razorpay — Install Razorpay SDK for payment gateway integration
+•	npm install axios — Install Axios for HTTP requests
+•	npm install body-parser — Install Body-Parser for handling JSON data
+•	npm install react-router-dom — Install React Router DOM for navigation
+
+
+Step 4: Run the Frontend (Patient Portal)
+Navigate to the frontend folder and run:
+•	cd frontend
+•	npm install
+•	npm run dev
+Access frontend at http://localhost:5173
+
+Step 5: Run the Admin Portal and Doctor Portal
+•	cd admin
+•	npm install
+•	npm run dev
+Access admin panel at http://localhost:5174
+
+Step 6: Run the Backend (Node.js + Express API)
+•	cd backend
+•	npm install
+•	npm run server
+Access backend API at http://localhost:4000
+
+Step 8: Verify the Setup
+Open Chrome and verify the following URLs:
+•	Frontend: http://localhost:5173 — Patient Portal
+•	Admin Panel: http://localhost:5174 — Admin & Doctor Portal
+•	Backend API: http://localhost:4000 — RESTful API Server
+
+Step 9: Completion
+You have successfully set up and launched the Doctor Appointment Booking System with AI Assistant.

@@ -1,0 +1,19 @@
+[
+  {
+    "patterns": [
+      "leave policy",
+      "pto",
+      "vacation",
+      "time off"
+    ],
+    "answer": "Our standard PTO is 15 days/year + local holidays. Submit PTO in the HR portal and inform your manager."
+  },
+  {
+    "patterns": [
+      "wifi",
+      "internet",
+      "vpn"
+    ],
+    "answer": "Office Wi\u2011Fi: SSID 'HMS\u2011STAFF'. For VPN, use the IT portal to enroll and download the profile."
+  }
+]
